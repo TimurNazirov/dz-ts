@@ -120,4 +120,4 @@ function generateWords(number: number, wordsArray?: string[]): string {
   return generateWords(remainder, words);
 }
 
-export default generateWords;
+export default toWords;
